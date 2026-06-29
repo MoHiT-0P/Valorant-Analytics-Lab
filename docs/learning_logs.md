@@ -19,3 +19,16 @@
 ### Lessons
 
 Sometimes the environment is the issue, not the code.
+
+## Day 2
+
+### Learned
+
+- HTTP Status Codes
+- requests.get()
+- HTML
+- Difference between scraping and parsing
+
+### Achievement
+
+Successfully downloaded the Masters London webpage and saved it locally.
